@@ -1,0 +1,5 @@
+pyyaml
+toml
+beautifulsoup4
+pytest
+pytest-cov
